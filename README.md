@@ -38,4 +38,13 @@ class Invoice:
 
 print("----------------------------------")
 h = Invoice("2", "green hammer", 34, 1)
-print(h)
+print(h)   
+
+
+Part Number: 2
+Description: green hammer
+Quantity: 34
+Price per item: $1.00
+Your payable amount is $34.00
+
+
